@@ -1,0 +1,1 @@
+# Daisy Agent Releases\n\nPublic release binaries for Daisy Agent CLI.\n\n## Install\n\n### Linux/macOS\n```bash\ncurl -fsSL https://github.com/JuanGPTcom/daisy-releases/releases/latest/download/install.sh | bash\n```\n\n### Windows (PowerShell)\n```powershell\niwr -useb https://github.com/JuanGPTcom/daisy-releases/releases/latest/download/install.ps1 | iex\n```
